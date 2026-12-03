@@ -1,0 +1,210 @@
+* {
+
+    scroll-behavior: smooth;
+
+
+}
+
+body {
+
+    min-height: 100vh;
+    
+
+}
+
+section {
+
+    min-height: 100vh;
+    scroll-snap-align: start;
+}
+
+.navbar a.active::before {
+
+
+    width: 100%;
+
+}
+
+
+.titolo_cameras {
+
+    font-family: "Roboto", sans-serif;
+    font-weight: 900!important;
+    font-style: normal;
+    font-size: 130px;
+    color: #221e1f;
+
+}
+
+.col_cameras {
+
+    padding-left: 30px;
+    text-align: left;
+    
+
+}
+
+.col-cameras {
+
+    text-align: left;
+    padding-left: 30px;
+
+}
+
+.col-cameras p {
+
+    font-size: 30px;
+
+}
+
+
+.pro_cons_tips {
+
+    font-weight: 600!important;
+    font-size: 40px;
+
+}
+
+.carousel-item, .active {
+
+    text-align: center;
+
+}
+
+.col-cameras img, .col-cameras3 img {
+
+    padding: 0;
+    
+}
+
+.carousel-item img {
+
+    max-height: 80vh;
+
+}
+
+
+.next_cameras{
+
+    text-align: center;
+}
+
+.next_cameras a{
+
+    text-decoration: none;
+    color: #221e1f;
+    font-style: italic;
+    font-weight: 600!important;
+    font-size: 40px!important;
+    text-align: center;
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* query *//* query *//* query *//* query *//* query *//* query *//* query *//* query *//* query *//* query *//* query *//* query *//* query *//* query *//* query *//* query *//* query *//* query */
+
+
+@media screen and (max-width: 1580px){
+
+    .titolo_cameras {
+
+    font-size: 100px;
+
+    }
+
+
+
+}
+
+@media screen and (max-width: 1280px ){     /*DA QUI IL CAROSELLO VA SOTTO, POI A 900 CAMBIA TITOLO */
+
+    .titolo_cameras {
+
+        font-size: 80px;
+    
+        }
+
+        .col-cameras3 {
+
+            display: none;
+        }
+
+        .carousel_1280 {
+
+            display: block!important;
+
+        }
+       
+    
+}
+
+
+@media screen and (max-width: 980px){
+
+    .titolo_cameras {
+
+        font-size: 60px;
+    
+        }
+    
+    
+}
+
+
+@media screen and (max-width:900px){
+
+    .next_cameras a {
+
+        font-size: 30px!important;
+    
+        }
+
+    .cameras_desktop{
+
+        display: none!important;
+    }
+
+    .cameras_mobile{
+
+        display: block!important;
+
+    }
+
+    .titolo_cameras_mobile {
+
+        font-family: "Roboto", sans-serif;
+        font-weight: 900!important;
+        font-style: normal;
+        font-size: 40px;
+        color: #221e1f;
+
+
+    }
+
+    .descrizione p {
+
+        font-size: 30px;
+
+    }
+
+    
+}

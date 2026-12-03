@@ -1,0 +1,169 @@
+*{
+
+    scroll-behavior: smooth;
+    
+    font-family: "familjen-grotesk", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+
+}
+
+
+
+.navbar a.active::before {
+
+
+    width: 100%;
+
+}
+
+body {
+
+    min-height: 100vh;
+    
+
+}
+
+section {
+
+    min-height: 100vh;
+    scroll-snap-align: start;
+}
+
+
+.col img {
+
+    padding: 0;
+}
+
+.titolo_paese {
+
+    font-family: "Roboto", sans-serif;
+    font-weight: 900!important;
+    font-style: normal;
+    font-size: 200px;
+    color: #221e1f;
+
+}
+
+.film_cinema {
+
+
+font-size: 30px;
+
+}
+
+
+.carousel-item img {
+
+    max-height: 80vh;
+
+}
+
+
+
+
+.torna_su, .vai_giu  {
+
+
+    font-size: 25px;
+    font-weight: 900!important;
+    font-style: italic;
+
+}
+
+
+.film_cinema a {
+
+    text-decoration: none;
+    color: #221e1f;
+
+
+}
+
+.film_cinema, .torna_su, .vai_giu{
+
+    padding-left: 10px;
+
+
+}
+
+
+
+
+
+/* query */ /* query *//* query *//* query *//* query *//* query *//* query *//* query *//* query *//* query *//* query *//* query *//* query *//* query *//* query *//* query *//* query *//* query *//* query */
+
+@media screen and (max-width: 1250px) {
+
+    .col {
+
+        padding-top: 100px;
+
+    }
+
+    
+    
+}
+
+@media screen and (max-width: 980px) {
+
+    .titolo_paese  {
+
+        font-size: 100px;
+
+    }
+
+    .greetings_home {
+
+        font-size: 80px;
+
+    }
+
+    .sopracarosello {
+
+        text-align: center;
+
+    }
+
+    .film_cinema, .torna_su {
+
+        padding-left: 0;
+    
+    }
+    
+    
+}
+
+
+@media screen and (max-width: 900px) {
+
+    .home_rullini {
+
+        display: none!important;
+
+    }
+
+    .container {
+
+        display: block!important;
+        padding-top: 90px;
+
+    }
+
+    .col_mobile  {
+
+        padding-left: 0;
+        padding-right: 0;
+        padding-top: 50px;
+        text-align: center;
+
+    }
+    
+    .container-carosello  {
+
+        padding-top: 0;
+    }
+
+
+}

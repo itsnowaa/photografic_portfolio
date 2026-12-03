@@ -1,0 +1,224 @@
+* {
+
+    scroll-behavior: smooth;
+
+
+}
+
+body {
+
+    min-height: 100vh;
+    
+
+}
+
+section {
+
+    min-height: 100vh;
+    scroll-snap-align: start;
+}
+
+
+.next_film {
+
+    text-align: center;
+}
+
+.next_film a{
+
+    text-decoration: none;
+    color: #221e1f;
+    font-style: italic;
+    font-weight: 600!important;
+    font-size: 40px!important;
+    text-align: center;
+
+}
+
+
+.navbar a.active::before {
+
+
+    width: 100%;
+
+}
+
+/* inizio pagina */
+
+.titolo_film {
+
+    font-family: "Roboto", sans-serif;
+    font-weight: 900!important;
+    font-style: normal;
+    font-size: 150px;
+    color: #221e1f;
+
+}
+
+.col-films img {
+
+padding: 0;
+
+width: 40%;
+
+}
+
+.col-films3 img {
+
+    padding: 0;
+    width: 60%;
+
+
+}
+
+.col-films p {
+
+    font-size: 30px;
+
+}
+
+
+.pro_cons {
+
+    font-weight: 600!important;
+    font-size: 40px;
+
+}
+
+
+.carousel-item, .active {
+
+
+    text-align: center;
+
+}
+
+
+
+
+
+
+
+
+@media screen and (max-width:1360px) {
+
+
+    .titolo_film {
+
+        font-size: 100px;
+
+    }
+    
+}
+
+@media screen and (max-width:1280px) {
+
+
+    .col-films3 {
+
+        display: none!important;
+
+    }
+
+    .carousel_1280 {
+
+        display: block!important;
+
+    }
+
+
+
+    
+}
+
+@media  screen and (max-width:930px) {
+    
+
+    .titolo_film {
+
+        font-size: 90px;
+
+    }
+
+}
+
+
+/* TUTTO IL DIV MOBILE *//* TUTTO IL DIV MOBILE *//* TUTTO IL DIV MOBILE *//* TUTTO IL DIV MOBILE *//* TUTTO IL DIV MOBILE *//* TUTTO IL DIV MOBILE *//* TUTTO IL DIV MOBILE */ 
+
+@media screen and (max-width: 900px){
+
+
+    .next_film a {
+
+    font-size: 30px!important;
+
+    }
+
+    .next_film {
+
+        text-align: left;
+    }
+
+
+    .film_desktop {
+
+        display: none;
+    }
+
+    .film_mobile {
+
+        display: block!important;
+
+
+    }
+
+    .col-films-mobile img {
+
+        width: 50%;
+        
+
+
+    }
+
+    .col-films-mobile {
+
+        
+        align-self: center;
+
+    }
+
+    .titolo_film_mobile{
+
+        font-weight: 600!important;
+        font-size: 40px;
+
+
+    }
+
+    .col-films-mobile p {
+
+        font-size: 25px;
+    }
+
+    .pro_cons_mobile {
+
+        font-size: 30px;
+        font-weight: 600!important;
+
+    }
+
+}
+
+/* MODIFICHE DIV MOBILE *//* MODIFICHE DIV MOBILE *//* MODIFICHE DIV MOBILE *//* MODIFICHE DIV MOBILE *//* MODIFICHE DIV MOBILE *//* MODIFICHE DIV MOBILE */
+
+@media screen and (max-width:768px) {
+
+
+    .col-films-mobile img {
+
+        width: 60%;
+
+    }
+    
+}
+
